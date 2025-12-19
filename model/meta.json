@@ -1,0 +1,70 @@
+{
+  "feature_columns": [
+    "age",
+    "sex",
+    "dataset",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalch",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "numeric_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "fbs",
+    "thalch",
+    "exang",
+    "oldpeak",
+    "ca"
+  ],
+  "categorical_features": [
+    "sex",
+    "dataset",
+    "cp",
+    "restecg",
+    "slope",
+    "thal"
+  ],
+  "categorical_values": {
+    "sex": [
+      "Female",
+      "Male"
+    ],
+    "dataset": [
+      "Cleveland",
+      "Hungary",
+      "Switzerland",
+      "VA Long Beach"
+    ],
+    "cp": [
+      "asymptomatic",
+      "atypical angina",
+      "non-anginal",
+      "typical angina"
+    ],
+    "restecg": [
+      "lv hypertrophy",
+      "normal",
+      "st-t abnormality"
+    ],
+    "slope": [
+      "downsloping",
+      "flat",
+      "upsloping"
+    ],
+    "thal": [
+      "fixed defect",
+      "normal",
+      "reversable defect"
+    ]
+  },
+  "best_model_name": "SVM_linear"
+}

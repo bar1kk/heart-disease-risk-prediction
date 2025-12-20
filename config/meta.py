@@ -32,3 +32,6 @@ class MetaConfig:
             )
             for f in meta["features"]
         ]
+
+        self.best_model_name = meta.get("best_model_name")
+        self.best_model_metrics = meta.get("best_model_metrics", {})

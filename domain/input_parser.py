@@ -9,10 +9,10 @@ class InputParser:
         if raw == "":
             raise InputValidationError(f"Поле '{feature.label}' не заповнене")
 
-        if feature.feature_type == FeatureType.BOOL:
+        if feature.type == FeatureType.BOOL:
             return 1.0 if raw == "True" else 0.0
 
-        if feature.feature_type == FeatureType.STRING:
+        if feature.type == FeatureType.STRING:
             return raw
 
         try:

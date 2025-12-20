@@ -2,7 +2,6 @@
   "feature_columns": [
     "age",
     "sex",
-    "dataset",
     "cp",
     "trestbps",
     "chol",
@@ -27,7 +26,6 @@
   ],
   "categorical_features": [
     "sex",
-    "dataset",
     "cp",
     "restecg",
     "slope",
@@ -37,12 +35,6 @@
     "sex": [
       "Female",
       "Male"
-    ],
-    "dataset": [
-      "Cleveland",
-      "Hungary",
-      "Switzerland",
-      "VA Long Beach"
     ],
     "cp": [
       "asymptomatic",
@@ -66,5 +58,5 @@
       "reversable defect"
     ]
   },
-  "best_model_name": "SVM_linear"
+  "best_model_name": "SVM_rbf"
 }

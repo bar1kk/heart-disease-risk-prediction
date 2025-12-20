@@ -1,111 +1,108 @@
 {
-  "feature_columns": [
-    "age",
-    "sex",
-    "cp",
-    "trestbps",
-    "chol",
-    "fbs",
-    "restecg",
-    "thalch",
-    "exang",
-    "oldpeak",
-    "slope",
-    "ca",
-    "thal"
-  ],
-  "numeric_features": [
-    "age",
-    "trestbps",
-    "chol",
-    "fbs",
-    "thalch",
-    "exang",
-    "oldpeak",
-    "ca"
-  ],
-  "categorical_features": [
-    "sex",
-    "cp",
-    "restecg",
-    "slope",
-    "thal"
-  ],
-  "categorical_values": {
-    "sex": [
-      "Female",
-      "Male"
-    ],
-    "cp": [
-      "asymptomatic",
-      "atypical angina",
-      "non-anginal",
-      "typical angina"
-    ],
-    "restecg": [
-      "lv hypertrophy",
-      "normal",
-      "st-t abnormality"
-    ],
-    "slope": [
-      "downsloping",
-      "flat",
-      "upsloping"
-    ],
-    "thal": [
-      "fixed defect",
-      "normal",
-      "reversable defect"
-    ]
-  },
-  "numeric_ranges": {
-    "age": {
+  "features": [
+    {
+      "name": "age",
+      "type": "int",
       "min": 28.0,
       "max": 77.0,
       "mean": 53.51086956521739
     },
-    "trestbps": {
+    {
+      "name": "sex",
+      "type": "string",
+      "values": [
+        "Female",
+        "Male"
+      ]
+    },
+    {
+      "name": "cp",
+      "type": "string",
+      "values": [
+        "asymptomatic",
+        "atypical angina",
+        "non-anginal",
+        "typical angina"
+      ]
+    },
+    {
+      "name": "trestbps",
+      "type": "int",
       "min": 0.0,
       "max": 200.0,
       "mean": 132.13240418118468
     },
-    "chol": {
+    {
+      "name": "chol",
+      "type": "int",
       "min": 0.0,
       "max": 603.0,
       "mean": 199.13033707865168
     },
-    "fbs": {
-      "min": 0.0,
-      "max": 1.0,
-      "mean": 0.16626506024096385
+    {
+      "name": "fbs",
+      "type": "bool"
     },
-    "thalch": {
+    {
+      "name": "restecg",
+      "type": "string",
+      "values": [
+        "lv hypertrophy",
+        "normal",
+        "st-t abnormality"
+      ]
+    },
+    {
+      "name": "thalch",
+      "type": "int",
       "min": 60.0,
       "max": 202.0,
       "mean": 137.5456647398844
     },
-    "exang": {
-      "min": 0.0,
-      "max": 1.0,
-      "mean": 0.3895953757225434
+    {
+      "name": "exang",
+      "type": "bool"
     },
-    "oldpeak": {
+    {
+      "name": "oldpeak",
+      "type": "float",
       "min": -2.6,
       "max": 6.2,
       "mean": 0.8787878787878788
     },
-    "ca": {
+    {
+      "name": "slope",
+      "type": "string",
+      "values": [
+        "downsloping",
+        "flat",
+        "upsloping"
+      ]
+    },
+    {
+      "name": "ca",
+      "type": "int",
       "min": 0.0,
       "max": 3.0,
       "mean": 0.6763754045307443
+    },
+    {
+      "name": "thal",
+      "type": "string",
+      "values": [
+        "fixed defect",
+        "normal",
+        "reversable defect"
+      ]
     }
-  },
-  "best_model_name": "RandomForest",
+  ],
+  "best_model_name": "SVM_rbf",
   "best_model_metrics": {
-    "Accuracy": 0.8695652173913043,
-    "Precision": 0.8545454545454545,
+    "Accuracy": 0.8478260869565217,
+    "Precision": 0.8245614035087719,
     "Recall": 0.9215686274509803,
-    "F1": 0.8867924528301887,
-    "AUC_ROC": 0.9232424677187948
+    "F1": 0.8703703703703703,
+    "AUC_ROC": 0.9200143472022956,
+    "FalseNegatives": 8
   }
 }

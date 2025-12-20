@@ -2,12 +2,9 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 import pandas as pd
 
-from config.meta import MetaConfig
-from domain.feature import FeatureType
-from domain.generator import FeatureValueGenerator
-from domain.input_parser import InputParser, InputValidationError
-from ml.model_loader import ModelLoader
-from ml.predictor import Predictor
+from config import MetaConfig
+from domain import FeatureType, FeatureValueGenerator, InputParser, InputValidationError
+from ml import ModelLoader, Predictor
 
 from ui.fields import EntryField, SelectField, BaseField
 

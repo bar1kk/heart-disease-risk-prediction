@@ -1,6 +1,6 @@
 import random
 import numpy as np
-from domain.feature import Feature, FeatureType
+from domain import Feature, FeatureType
 
 class FeatureValueGenerator:
 

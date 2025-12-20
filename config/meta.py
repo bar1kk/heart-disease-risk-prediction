@@ -1,4 +1,4 @@
-from domain.feature import Feature, FeatureType
+from domain import Feature, FeatureType
 
 
 LABELS = {

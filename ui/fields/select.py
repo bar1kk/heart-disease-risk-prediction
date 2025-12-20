@@ -1,5 +1,5 @@
 from tkinter import ttk
-from ui.fields.base import BaseField
+from ui.fields import BaseField
 
 
 class SelectField(BaseField):

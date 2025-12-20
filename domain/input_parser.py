@@ -1,4 +1,4 @@
-from domain.feature import FeatureType
+from domain import FeatureType
 
 class InputValidationError(Exception):
     pass
